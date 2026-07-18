@@ -13,6 +13,6 @@ jobs:
       Greeting: Hello
     steps:
       - name: "hello good morning"
-        run: echo "$Greeting $First_name is in ${{ vars.des}}"
+        run: echo "$Greeting $First_name is in ${{ vars.PROJECT_LEVEL}}"
         env:
           First_name: vishal
