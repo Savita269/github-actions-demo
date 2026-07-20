@@ -10,9 +10,9 @@ jobs:
   test_context_variables:
     runs-on: ubuntu_latest
     steps:
-      name: "checking context variables"
-    run: 
-      echo "Repository name : ${{github.repository}}"
-      echo "Repository name : $${{github.workflow}}"
+       - name: "hello good morning"
+         run: 
+           echo "Repository name ${{github.repository}}"
+           echo "Repository workflow ${{github.workflow}}"
     
     
